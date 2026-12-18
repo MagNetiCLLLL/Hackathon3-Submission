@@ -1,4 +1,4 @@
-"""Install or check the optional Titan desktop. Windows users can run setup/Start.cmd."""
+"""Install or check the optional Titan desktop. Windows users can run start_GUI.cmd."""
 from __future__ import annotations
 
 import argparse
@@ -133,7 +133,7 @@ def main():
     parser.add_argument("--verify", action="store_true", help="Check the desktop offscreen and exit")
     args = parser.parse_args()
     if sys.version_info[:2] != (3, 12):
-        raise RuntimeError("Use Python 3.12 or setup/Start.cmd on Windows.")
+        raise RuntimeError("Use Python 3.12 or start_GUI.cmd on Windows.")
     if Path(sys.prefix).resolve() != VENV.resolve():
         if not PYTHON.is_file():
             print(f"Creating local environment in {VENV}", flush=True)

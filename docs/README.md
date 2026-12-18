@@ -6,7 +6,7 @@ The solver estimates 52 hidden microscope parameters and reports an uncertainty 
 
 ## Try the desktop demo on Windows 11 x64
 
-1. [Download the ZIP](https://github.com/MagNetiCLLLL/Hackathon3-Submission/archive/refs/heads/main.zip), extract it to a writable folder and double-click **setup/Start.cmd**. Allow 1.5 GB for setup. The first launch downloads Python, the GUI dependencies and the official simulator. Later launches work offline.
+1. [Download the ZIP](https://github.com/MagNetiCLLLL/Hackathon3-Submission/archive/refs/heads/main.zip), extract it to a writable folder and double-click **start_GUI.cmd** in the project root, next to `solver.py`. Allow 1.5 GB for setup. The first launch downloads Python, the GUI dependencies and the official simulator. Later launches work offline.
 2. Choose **L3**, enter a practice seed such as **75** and click **Load**. Change a lens setting in **Free Control** to see its effect on the simulated image.
 3. Keep **Standalone** and **Cap 3000**, then click **Find & match L3**. **Load** takes one extra reference image. The three solver runs took 15–22 minutes each.
 
