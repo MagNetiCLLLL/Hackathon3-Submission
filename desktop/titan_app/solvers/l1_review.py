@@ -31,7 +31,7 @@ def validate_archive(archive, sub):
             raise ValueError("Unexpected standalone camera retry log.")
         from titan_app.solvers.standalone_l3 import _runtime
         with _runtime():
-            from l1_review import validate_archive as validate_standalone
+            from solver_core.l1_review import validate_archive as validate_standalone
             return validate_standalone(archive, sub)
     if (archive.get("complete") is not True or not isinstance(frames, list) or not frames
             or any(type(archive.get(k)) is not int for k in ("start", "planned", "acquisitions"))

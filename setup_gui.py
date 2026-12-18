@@ -1,4 +1,4 @@
-"""Install or check the optional Titan desktop. Windows users can run Start.cmd."""
+"""Install or check the optional Titan desktop. Windows users can run setup/Start.cmd."""
 from __future__ import annotations
 
 import argparse
@@ -21,7 +21,8 @@ DESKTOP = ROOT / "desktop"
 RUNTIME = DESKTOP / ".runtime"
 VENV = RUNTIME / ".venv"
 PYTHON = VENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
-REQUIREMENTS = ROOT / "requirements-gui.txt"
+SETUP = ROOT / "setup"
+REQUIREMENTS = SETUP / "requirements-gui.txt"
 UV = RUNTIME / "uv.exe"
 UV_SHA256 = "6f6a56ca3972fb9cee588969bb47ae8578c8a19e484eb3cb6bea3aeaca8f4646"
 
@@ -68,7 +69,7 @@ def download(job):
 
 
 def prepare_sources():
-    manifest = json.loads((ROOT / "gui-sources.json").read_bytes())
+    manifest = json.loads((SETUP / "gui-sources.json").read_bytes())
     for name, source in manifest.items():
         key = name.upper()
         if override := os.environ.get(key):
@@ -108,8 +109,8 @@ def verify():
     import numba
     import scipy
     import threadpoolctl
-    import solve
-    import pupil_reference
+    import solver
+    from solver_core import pupil_reference
 
     drawing = Path(os.environ["EDMORE"]) / "vendor/talos-twin/nexus/titan_3217_tem.yaml"
     build(load_tree(str(drawing)))
@@ -117,7 +118,7 @@ def verify():
     if not all(map(callable, [ColumnControl.acquire, open_titan, NominalModel.set_params,
                               column_mode.configure, RaySim, threadpoolctl.threadpool_limits])):
         raise RuntimeError("Incompatible public Titan API")
-    if Path(solve.__file__).resolve() != ROOT / "solve.py":
+    if Path(solver.__file__).resolve() != ROOT / "solver.py":
         raise RuntimeError("Unexpected competition solver")
     app = create_app()
     app.processEvents()
@@ -132,7 +133,7 @@ def main():
     parser.add_argument("--verify", action="store_true", help="Check the desktop offscreen and exit")
     args = parser.parse_args()
     if sys.version_info[:2] != (3, 12):
-        raise RuntimeError("Use Python 3.12 or Start.cmd on Windows.")
+        raise RuntimeError("Use Python 3.12 or setup/Start.cmd on Windows.")
     if Path(sys.prefix).resolve() != VENV.resolve():
         if not PYTHON.is_file():
             print(f"Creating local environment in {VENV}", flush=True)

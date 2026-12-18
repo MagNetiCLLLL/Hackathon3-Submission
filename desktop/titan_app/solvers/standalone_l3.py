@@ -17,16 +17,16 @@ from titan_app.titan import Commands
 
 @contextmanager
 def _runtime():
-    # Both clients use the same flat module tree, including lazy imports
+    # Both clients use the same solver_core package, including lazy imports
     # during fitting and offline replay. The desktop uses qualified imports.
     configure(limit_resources=False)
     root = str(PROJECT_ROOT)
     sys.path.insert(0, root)
     try:
-        import solve
-        if Path(solve.__file__).resolve() != PROJECT_ROOT / "solve.py":
-            raise ImportError("Expected the repository's solve.py beside the desktop directory.")
-        yield solve
+        import solver
+        if Path(solver.__file__).resolve() != PROJECT_ROOT / "solver.py":
+            raise ImportError("Expected the repository's solver.py beside the desktop directory.")
+        yield solver
     finally:
         sys.path.remove(root)
 
@@ -88,7 +88,7 @@ class _LiveSession:
 
 
 def collect(session, result, *, team, limit, progress, stop, on_preview, checkpoint):
-    """Bind the desktop camera and input limits to the submitted solve.py."""
+    """Bind the desktop camera and input limits to the shared solver.py."""
     def report(fit, stage="Joint fit"):
         if checkpoint is not None:
             checkpoint(fit["estimates"], stage=stage)
@@ -96,7 +96,7 @@ def collect(session, result, *, team, limit, progress, stop, on_preview, checkpo
             publish_fit(on_preview, fit["estimates"], stage=stage)
 
     with _runtime() as entry:
-        from image_series import Camera
+        from solver_core.image_series import Camera
 
         live = _LiveSession(session, result, stop, progress, on_preview, entry.BUDGET)
         camera = Camera(live, result.folder, cap=limit, progress=progress, stop=stop)
@@ -128,5 +128,5 @@ def collect(session, result, *, team, limit, progress, stop, on_preview, checkpo
 def replay(folder, *, team, progress, stop):
     """Replay adaptive blocks with the same priors and calibration as acquisition."""
     with _runtime() as entry, entry.fresh_database() as db:
-        from l3_solver import fit
+        from solver_core.l3_solver import fit
         return fit(folder, team=team, progress=progress, stop=stop, db=db)
