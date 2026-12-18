@@ -1,0 +1,175 @@
+QWidget {
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 13px;
+    color: #1b3245;
+}
+QMainWindow { background: #ffffff; }
+#solverBar { background: #ffffff; border-top: 1px solid #d4e0e9; }
+#solverBar #fitStatus { color: #1b4450; font-weight: 600; }
+#solverBar QProgressBar { background: #e4eeef; border: 0; border-radius: 2px; }
+#solverBar QProgressBar::chunk { background: #159286; border-radius: 2px; }
+#solverBar QCheckBox::indicator, #sigmaToggle::indicator {
+    width: 13px; height: 13px; border-radius: 3px;
+    border: 1px solid #879baa; background: white;
+}
+#solverBar QCheckBox::indicator:checked, #sigmaToggle::indicator:checked {
+    image: url(titan:check.svg); background: #0b716a; border-color: #0b716a;
+}
+#solverBar QCheckBox::indicator:checked:disabled { background: #86a7a5; border-color: #86a7a5; }
+#workspace, #freePanel { background: #f2f5f8; }
+QSplitter::handle:horizontal { background: #dbe3ea; }
+QSplitter::handle:vertical { background: #f2f5f8; }
+QSplitter::handle:hover { background: #bcd7d5; }
+#header { background: white; border-bottom: 1px solid #dce4ea; }
+#manualBar { background: #fbfcfd; border-bottom: 1px solid #dce4ea; }
+#manualBar QCheckBox { font-weight: 600; color: #0b716a; spacing: 6px; }
+#freePanel #manualBar QCheckBox { color: #245891; }
+#manualBar QPushButton { padding: 4px 8px; min-height: 20px; }
+#manualBar QPushButton#archivePath { background: #eaf4f3; color: #12655d; border: none; }
+#manualBar QPushButton#archivePath:hover { background: #d3eae6; }
+#card { background: white; border: 1px solid #dbe3ea; border-radius: 8px; }
+#detector { background: #111e29; }
+#frameStrip QLabel { font-size: 12px; color: #e4eef5; }
+#cursor { font-size: 12px; color: #c1cfdb; }
+#liveReadout { font-size: 12px; font-weight: 600; color: #82e6d2; }
+#freePanel #liveReadout { color: #a2d2ff; }
+#title { font-size: 21px; font-weight: 650; letter-spacing: -0.4px; }
+#heading { font-size: 18px; font-weight: 650; }
+#badge {
+    background: #e0f3ef; color: #08615c;
+    font-weight: 650; padding: 4px 9px; border-radius: 5px;
+}
+#muted, #notes { color: #52687c; }
+#notes {
+    font-size: 12px; background: #f9fbfc; padding: 7px 12px;
+    border-top: 1px solid #e4ebf0;
+}
+#status { color: #106963; font-weight: 600; }
+QPushButton {
+    background: #fff; border: 1px solid #c5d1db; padding: 6px 12px;
+    border-radius: 5px; font-weight: 600; min-height: 17px;
+}
+QPushButton:hover { background: #eef7f7; border-color: #88b4b0; }
+QPushButton:pressed { background: #dfefee; }
+QPushButton:disabled { color: #8393a1; background: #f6f8fa; }
+QPushButton:focus { border-color: #138780; }
+QPushButton#primary {
+    background: #0b716a; border-color: #0b716a; color: white;
+    min-height: 23px; font-size: 14px; font-weight: 600;
+}
+QPushButton#primary:hover { background: #095d58; }
+QPushButton#primary:pressed { background: #074944; }
+QPushButton#primary:disabled { background: #86a7a5; border-color: #86a7a5; }
+QPushButton#fit {
+    padding: 1px 10px; background: #263949; border: 1px solid #415363;
+    color: white; font-size: 12px; min-height: 20px;
+}
+QPushButton#fit:hover { background: #364e60; }
+QPushButton#fit:disabled { background: #1b2a36; color: #8293a1; }
+QSpinBox, QDoubleSpinBox, QComboBox {
+    background: #fff; border: 1px solid #c4d2db; border-radius: 4px;
+    padding: 4px 6px; min-height: 20px; selection-background-color: #0b716a;
+}
+QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus { border: 1px solid #0b8b7d; }
+QSpinBox:disabled, QDoubleSpinBox:disabled, QComboBox:disabled { color: #65808f; }
+QAbstractSpinBox::up-button, QAbstractSpinBox::down-button {
+    subcontrol-origin: padding;
+    border: none; background: transparent; width: 17px;
+}
+QAbstractSpinBox::up-button { subcontrol-position: top right; }
+QAbstractSpinBox::down-button { subcontrol-position: bottom right; }
+QAbstractSpinBox::up-button:hover, QAbstractSpinBox::down-button:hover { background: #d6ebe8; }
+QAbstractSpinBox::up-arrow { image: url(titan:up.svg); width: 9px; height: 6px; }
+QAbstractSpinBox::down-arrow { image: url(titan:down.svg); width: 9px; height: 6px; }
+QComboBox::drop-down { border: none; width: 20px; }
+QComboBox::down-arrow { image: url(titan:down.svg); width: 10px; height: 6px; }
+QComboBox QAbstractItemView { background: white; selection-background-color: #0b716a; }
+QTabWidget::pane { background: white; border: none; }
+QTabWidget::tab-bar { left: 0; }
+QTabBar::tab {
+    background: white; padding: 9px 15px; color: #587084;
+    border-bottom: 3px solid white; font-weight: 600;
+}
+QTabBar::tab:hover { background: #f4f9fa; }
+QTabBar::tab:selected { color: #096860; border-bottom-color: #0c8278; }
+QTabBar#paneTabs::tab { padding: 5px 12px; }
+QTabBar#paneTabs::tab:last:selected { color: #245891; border-bottom-color: #356bae; }
+QTableWidget { background: white; border: 0; outline: 0; }
+QTableWidget::item { padding: 0 7px; border-bottom: 1px solid #ecf0f3; }
+QTableWidget#manualTable::item { padding: 0 1px; }
+QTableWidget#manualTable::item:first { padding-left: 6px; }
+QHeaderView::section {
+    background: #edf2f6; border: none; color: #4b6175;
+    padding: 3px; font-size: 12px; font-weight: 600;
+}
+QHeaderView::section:first { padding-left: 10px; }
+QTableWidget#manualTable QHeaderView::section { padding-top: 1px; padding-bottom: 1px; }
+QTableWidget QDoubleSpinBox {
+    background: #f4fbfa; border-color: #c0dcd8; color: #075f59;
+    padding: 1px 4px; margin: 3px 2px; min-height: 18px;
+}
+QTableWidget QDoubleSpinBox:focus { border-color: #098377; background: white; }
+#freePanel #title, #freePanel #status { color: #245891; }
+#freePanel #badge { background: #e6effc; color: #245891; }
+#freePanel QPushButton#primary { background: #2d609d; border-color: #2d609d; }
+#freePanel QPushButton#primary:hover { background: #1b497e; }
+#freePanel QPushButton#primary:disabled { background: #829dbd; border-color: #829dbd; }
+#freePanel QTableWidget QDoubleSpinBox {
+    background: #ffffff; border-color: #cdd7e2; color: #1b3245; font-size: 12px;
+    /* Keep the last digit of a fitted gain or hysteresis visible. */
+    padding: 0px; margin: 1px 0px;
+}
+#freePanel QTableWidget QDoubleSpinBox[target="true"] {
+    background: #edf5ff; border-color: #acc9ee; color: #184f8d;
+}
+#freePanel QTableWidget QDoubleSpinBox[linked="true"] {
+    background: #f0f4f6; border-color: #e0e7ed; color: #425e70;
+}
+#freePanel QTableWidget QDoubleSpinBox:focus { border-color: #215594; }
+#freePanel QTabBar::tab:selected { color: #245891; border-bottom-color: #356bae; }
+#estimateHead { background: #edf2f6; }
+#estimateRow { background: #ffffff; border-bottom: 1px solid #dfe7ee; }
+#estimateRow QLabel { border: none; }
+#estimateRow QDoubleSpinBox {
+    background: #f4fbfa; border-color: #c0dcd8; color: #075f59;
+    min-height: 18px; padding: 2px 3px; font-size: 12px;
+}
+#estimateRow QDoubleSpinBox:focus { border-color: #098377; background: white; }
+#columnTitle { font-size: 12px; font-weight: 600; color: #4b6175; }
+#opticName { font-weight: 600; }
+#estimateName { color: #075f59; font-size: 12px; }
+#truth { color: #245b9e; font-size: 12px; }
+#estimateRow #muted { font-size: 12px; }
+#workspace QDoubleSpinBox[fixed="true"], #estimateRow QDoubleSpinBox:disabled {
+    background: #f3f5f7; border-color: #e1e6ea; color: #5f7180;
+}
+#estimateRow QCheckBox { spacing: 6px; color: #5f7180; }
+#estimateRow QCheckBox:checked { color: #076b64; font-weight: 650; }
+QDialog { background: #f4f7fa; }
+QToolTip { color: white; background: #162e3e; border: none; padding: 5px; }
+
+/* Manual step editors adjust an increment, never a microscope value. */
+#stepHint { color: #89550f; font-size: 12px; font-weight: 600; }
+QDoubleSpinBox#axisStep, #workspace QDoubleSpinBox#axisStep, #freePanel QDoubleSpinBox#axisStep {
+    color: #825312; background: #fff8e9; border: 1px solid #ecdbb9;
+    font-size: 12px; padding: 3px 1px; min-height: 20px;
+}
+#workspace QTableWidget QDoubleSpinBox#axisStep, #freePanel QTableWidget QDoubleSpinBox#axisStep {
+    padding: 1px 0px; margin: 3px 3px 3px 0px; min-height: 18px; font-size: 11px;
+}
+#workspace #estimateRow QDoubleSpinBox { padding: 0px 3px; }
+#workspace #estimateRow QDoubleSpinBox#axisStep {
+    padding: 0px 1px; min-height: 18px; margin-right: 3px;
+}
+/* Leave room for the full line edit even in the shortest manual rows. */
+QTableWidget#manualTable QDoubleSpinBox,
+#workspace QTableWidget#manualTable QDoubleSpinBox#axisStep,
+#freePanel QTableWidget#manualTable QDoubleSpinBox#axisStep {
+    padding-top: 0px; padding-bottom: 0px; margin-top: 1px; margin-bottom: 1px;
+}
+#workspace QDoubleSpinBox#axisStep:disabled {
+    background: #f3f5f7; color: #84919c; border-color: #dfe6eb;
+}
+#workspace QDoubleSpinBox#axisStep:focus, #freePanel QDoubleSpinBox#axisStep:focus {
+    color: #644008; border-color: #c48a26; background: #ffefc8;
+}

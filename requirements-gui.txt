@@ -1,0 +1,20 @@
+# Standalone desktop, CPython 3.12. Keep the competition requirements separate.
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+llvmlite==0.50.0
+PyYAML==6.0.4
+PySide6-Essentials==6.11.1
+shiboken6==6.11.1
+threadpoolctl==3.8.0
+psutil==7.2.2
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6

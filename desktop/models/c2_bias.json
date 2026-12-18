@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "training_seeds": [
+    3,
+    17,
+    42,
+    74,
+    111,
+    222
+  ],
+  "units": "absolute fraction",
+  "features": {
+    "split_on_negative": [
+      "intercept",
+      "dx / a",
+      "sigma / a"
+    ],
+    "other": [
+      "intercept"
+    ]
+  },
+  "model": {
+    "grating_off_negative": {
+      "count": 12,
+      "coefficients": [
+        -0.001441437290925598
+      ],
+      "floor": 0.0004011233801046267
+    },
+    "grating_off_positive": {
+      "count": 12,
+      "coefficients": [
+        0.0
+      ],
+      "floor": 0.0003
+    },
+    "grating_on_negative": {
+      "count": 20,
+      "coefficients": [
+        0.0
+      ],
+      "floor": 0.0002427845235998808
+    },
+    "grating_on_positive": {
+      "count": 20,
+      "coefficients": [
+        0.0
+      ],
+      "floor": 0.00015
+    },
+    "split_off_negative": {
+      "count": 12,
+      "coefficients": [
+        -0.0020900951725972474
+      ],
+      "floor": 0.0003
+    },
+    "split_off_positive": {
+      "count": 12,
+      "coefficients": [
+        0.0
+      ],
+      "floor": 0.0003
+    },
+    "split_on_negative": {
+      "count": 20,
+      "coefficients": [
+        0.005513945556455279,
+        -0.00985932986059691,
+        -0.030769014962612858
+      ],
+      "floor": 0.0001816160180969642
+    },
+    "split_on_positive": {
+      "count": 20,
+      "coefficients": [
+        0.0
+      ],
+      "floor": 0.00019999943302318339
+    }
+  },
+  "folds": {
+    "3": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0015429154793701716
+          ],
+          "floor": 0.0003
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "grating_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00019599357460217074
+        },
+        "grating_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.002064263787568765
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.005658551564941946,
+            -0.010424524888870159,
+            -0.024390721738494166
+          ],
+          "floor": 0.00023783552760028666
+        },
+        "split_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0002692755293732161
+        }
+      },
+      "validation": {
+        "count": 24,
+        "rmse_raw": 0.001422633962411166,
+        "rmse_corrected": 0.0004617042286430774
+      }
+    },
+    "17": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.001459795897001548
+          ],
+          "floor": 0.00035165412107402116
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "grating_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00032740210695073215
+        },
+        "grating_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.002129843584205393
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.00448948122605762,
+            -0.008065774764878615,
+            -0.03192814577854623
+          ],
+          "floor": 0.00023008775689633133
+        },
+        "split_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00022093005158557388
+        }
+      },
+      "validation": {
+        "count": 24,
+        "rmse_raw": 0.0011300475447604463,
+        "rmse_corrected": 0.0004311785612740353
+      }
+    },
+    "42": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0014383537913287832
+          ],
+          "floor": 0.0004094250929793058
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "grating_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00030293233415757174
+        },
+        "grating_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.00209966207679384
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.005611199338235189,
+            -0.010174921910599483,
+            -0.02976478537535982
+          ],
+          "floor": 0.0002400313574091532
+        },
+        "split_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00017930887835806378
+        }
+      },
+      "validation": {
+        "count": 24,
+        "rmse_raw": 0.0010017332072757429,
+        "rmse_corrected": 0.0004012706505807173
+      }
+    },
+    "74": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0013998440414593747
+          ],
+          "floor": 0.0004536897027694235
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.00035691957117112155
+          ],
+          "floor": 0.0003
+        },
+        "grating_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00031212612559338023
+        },
+        "grating_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0020232690203686563
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0057617637791785485,
+            -0.010208028080682868,
+            -0.031060618920490723
+          ],
+          "floor": 0.00015
+        },
+        "split_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.00018713173761211052
+          ],
+          "floor": 0.00015
+        }
+      },
+      "validation": {
+        "count": 24,
+        "rmse_raw": 0.0010028814436315113,
+        "rmse_corrected": 0.0005009441226744592
+      }
+    },
+    "111": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0013591524121030374
+          ],
+          "floor": 0.000424510479691276
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "grating_on_negative": {
+          "count": 20,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0002427845235998808
+        },
+        "grating_on_positive": {
+          "count": 20,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0020708290555145783
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 20,
+          "coefficients": [
+            0.005513945556455279,
+            -0.00985932986059691,
+            -0.030769014962612858
+          ],
+          "floor": 0.0001816160180969642
+        },
+        "split_on_positive": {
+          "count": 20,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00019999943302318339
+        }
+      },
+      "validation": {
+        "count": 8,
+        "rmse_raw": 0.0014972454324271864,
+        "rmse_corrected": 0.0005026263434031005
+      }
+    },
+    "222": {
+      "model": {
+        "grating_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.0014485621242906698
+          ],
+          "floor": 0.00047085708113205624
+        },
+        "grating_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003058680326820197
+        },
+        "grating_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "grating_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00015
+        },
+        "split_off_negative": {
+          "count": 10,
+          "coefficients": [
+            -0.002152703511132248
+          ],
+          "floor": 0.0003
+        },
+        "split_off_positive": {
+          "count": 10,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.0003
+        },
+        "split_on_negative": {
+          "count": 16,
+          "coefficients": [
+            0.0055911129274954134,
+            -0.010033968368586096,
+            -0.030485138851171482
+          ],
+          "floor": 0.0002455065629502553
+        },
+        "split_on_positive": {
+          "count": 16,
+          "coefficients": [
+            0.0
+          ],
+          "floor": 0.00022928924361834783
+        }
+      },
+      "validation": {
+        "count": 24,
+        "rmse_raw": 0.0011034021719019953,
+        "rmse_corrected": 0.0004248192781584221
+      }
+    }
+  },
+  "leave_one_seed_out": {
+    "count": 128,
+    "rmse_raw": 0.0011679212115627367,
+    "rmse_corrected": 0.0004491098268306919
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "MLM3_Challenges": {
+    "owner": "christophys",
+    "commit": "22869598d4662abd09d95ef509d1f6e68bbcf054",
+    "sha256": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "NOTICE": "79c418efd4e3f6c8083a285c28fd8fd41fb19d8ff238c2eab86cc68fa1b4c8f3",
+      "mlm3/__init__.py": "587ba3d355f865c60398becb5ef2993142337973eac082b457c4a128d40fcfb4",
+      "mlm3/column_oracle/__init__.py": "812a7760fe4f02bff1c7d98e8f06d696aab34ba7983029e718eb3ca9905da5fe",
+      "mlm3/column_oracle/client.py": "5ed7115b09dbed1aee19ae6ffb0b83572061746df5799eafaccd2d0f8cefbde7",
+      "mlm3/column_oracle/identifiability.py": "546a2b88fe28039f085828d9449106c1767c22d2b10702132302922f486f6400",
+      "mlm3/column_oracle/oracle.py": "91d3569f053397ca9e8ed3dd6d0e17708848267cac78587a3c87794d27a679b1",
+      "mlm3/column_oracle/score.py": "24f3efb90d2a3255dc230ff29a22c0e331e2b2409a59508b104d5fb0862fa68e",
+      "mlm3/column_oracle/server.py": "59ad35f852e0d3ee9f72784a704c23c6c184c4b71670a0433da2a76dfd683b45",
+      "mlm3/column_oracle/twin.py": "79ef03e3d85069511b9c87ef292ba8a8e29fe32ab1514048b2c2158d05fffeb0",
+      "mlm3/edmore.py": "db41c801c2b0210db92a587270eefc36877954a9cd7c957cdd9f235843d56fbb"
+    }
+  },
+  "EDMORE": {
+    "owner": "ben-mengz",
+    "commit": "aaf8d5f9cf0cb6f18fd68546ea89dbd1fcdcf0ae",
+    "sha256": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "NOTICE": "8f9dfe58020daf6d8884cad942d2db99655a2fd52a5d1c7b48b8d7170c574468",
+      "vendor/emtwin/NOTICE": "7a5055e3bb83e3e7b8cd042588f37ce434e3477e84291655d1c6be25f6683e18",
+      "vendor/emtwin/edmore_emtwin.py": "6c5f2f051021a57bd396403c24f0f73e40d65973b111309cea8060f4cb2de0c9",
+      "vendor/emtwin/emtwin/DisplayConfig.py": "adb36a760bc89ee0991ac53aaa9893dab54cd94ee1ad1ba897ec00c1aee64f1b",
+      "vendor/emtwin/emtwin/Imperfections.py": "137413205cf7edd78fff27b498b6de2887dcaec655f5cdb76c03f30cb00d99e4",
+      "vendor/emtwin/emtwin/MicroscopeBuilder.py": "de46cf9d3ed8c1ae5f3e803963fff9d2375ead87001fd38b333ff31b4dbdc010",
+      "vendor/emtwin/emtwin/RaySim.py": "b707043de76bb4f676c441a59b9f8f934a4619e94fbfdb7d5f0c80706e9ac8da",
+      "vendor/emtwin/emtwin/StoreTwin.py": "56fb3b76e36729a2f171c41cdf3f1f2e38e71bf002d5004e01b752f568dc776b",
+      "vendor/emtwin/emtwin/TwinSim.py": "feb6ba910c1b4be1cebc66a60d40a3735308ce39d2853859caf459d7a6cb39a7",
+      "vendor/emtwin/emtwin/WaveSim.py": "f891170089603aba322df3e4cd41fb4981bb2987be829d9a13c7ba45562592d8",
+      "vendor/emtwin/emtwin/__init__.py": "1143a2861c20307e944e544f545d00e19b49e156dbcf9cf387ac9eb83d78b4f3",
+      "vendor/emtwin/emtwin/aberrations.py": "19dcc1ab7e606e329234cb2ff3b29b7e53a8f1a999923ac271bcda64051e358a",
+      "vendor/emtwin/emtwin/tem_diagram.py": "168c8beef72912c3403142213bfa62d634f71eeaa79bd03651037fe5a6b230b2",
+      "vendor/talos-twin/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "vendor/talos-twin/NOTICE": "ca6efded7d6c726823e3fa51b24d1d62943dbf0891d1e8ab631dc7de90542c02",
+      "vendor/talos-twin/nexus/titan_3217_tem.yaml": "88da28edacda3bec0df09eca5f6e8655e2fc63de627e89bac3b1ae98579cfed5",
+      "vendor/talos-twin/tem_twin3/__init__.py": "bc7550c9303dc7eccb18b73947d21cdbe8e00910f4f50ed532eeaa0503a53ddc",
+      "vendor/talos-twin/tem_twin3/column_mode.py": "e98227bfbdabb070f10200b6ba173fbc3cf65be1afba8dbed429aa2f7f8e91cf",
+      "vendor/talos-twin/tem_twin3/column_oracle/__init__.py": "433b696cefb17149cec501bba56dad06eabccb66a49ec0266aecd5ddd33a2e6c",
+      "vendor/talos-twin/tem_twin3/column_oracle/client.py": "29fce8ab4dafa99816c473a95e66b7264c5b5058d32676ed56b54b777d62f621",
+      "vendor/talos-twin/tem_twin3/column_oracle/identifiability.py": "cc0c29b97dd9278ae15c154bbfeb28927a8e83ebdde4efa9f806a245881c42a3",
+      "vendor/talos-twin/tem_twin3/column_oracle/oracle.py": "424981faa60f05dc51a83d7ce5345d9b1582840aafe87b3cd036fd42b5cdfb4e",
+      "vendor/talos-twin/tem_twin3/column_oracle/score.py": "bb10f4733b4e5b73ff26d10eb745176e83bf9f25aac9671ce283bbf189c07aaa",
+      "vendor/talos-twin/tem_twin3/column_oracle/server.py": "c49cd6cdbf15d8f7b1de33994259e863c8bce9927eb517d03c681179fadb7a1e",
+      "vendor/talos-twin/tem_twin3/edmore_emtwin.py": "a44d3d8394864b0ee380f1199e8cb6139faf27cab0513906d6a6b9a60c9715b6"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Python 3.12. The organisers provide MLM3, EDMORE, NumPy, SciPy, Numba and PyYAML.
+threadpoolctl==3.8.0
